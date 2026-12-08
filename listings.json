@@ -1,21 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:04:46.167360",
+  "generatedAt": "2026-12-08T06:06:07.070432",
   "listings": [
-    {
-      "id": "maple-215a0bf3d64a0a9e",
-      "source": "Maple Housing",
-      "sourceUrl": "https://www.maple-h.co.jp/estate_db/6858%ef%bc%9a%e6%b8%a9%e6%b3%89%e4%bb%98%e3%81%8d%e9%9c%b2%e5%a4%a9%e9%a2%a8%e5%91%82%e3%81%a8bbq%e3%83%86%e3%83%a9%e3%82%b9%e3%81%ae%e3%81%82%e3%82%8b%e3%83%93%e3%83%ab%e3%83%89%e3%82%a4%e3%83%b3/",
-      "title": "温泉付き露天風呂とbbqテラスのあるビルドイン",
-      "titleEn": "Higashi-Izu Property",
-      "propertyType": "house",
-      "city": "東伊豆",
-      "priceJpy": 35000000,
-      "seaViewScore": 4,
-      "imageUrl": "https://www.maple-h.co.jp/wp-content/uploads/2026/05/6858-1.jpg",
-      "yearBuilt": 1989,
-      "address": "賀茂郡東伊豆町大川",
-      "firstSeen": "2026-10-26"
-    },
     {
       "id": "maple-6d21c804b0e76c4a",
       "source": "Maple Housing",
@@ -71,7 +56,7 @@
       "city": "下田",
       "priceJpy": 29800000,
       "seaViewScore": 3,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/98036165_1_500_500_3.jpg?t=01795662631",
+      "imageUrl": "https://cdn.img-asp.jp/bkn/98036165_1_500_500_3.jpg?t=01796604875",
       "yearBuilt": 1977,
       "firstSeen": "2026-10-22"
     },
@@ -85,8 +70,8 @@
       "city": "東伊豆",
       "priceJpy": 4500000,
       "seaViewScore": 3,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/103353744_1_500_500_3.jpg?t=01795662588",
-      "yearBuilt": 1969,
+      "imageUrl": "https://cdn.img-asp.jp/bkn/103353744_1_500_500_3.jpg?t=01796604843",
+      "yearBuilt": 1993,
       "firstSeen": "2026-10-22"
     },
     {
@@ -99,7 +84,7 @@
       "city": "東伊豆",
       "priceJpy": 10800000,
       "seaViewScore": 2,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/105473796_1_500_500_3.jpg?t=01795662664",
+      "imageUrl": "https://cdn.img-asp.jp/bkn/105473796_1_500_500_3.jpg?t=01796604916",
       "yearBuilt": 1966,
       "firstSeen": "2026-10-22"
     },
@@ -113,8 +98,8 @@
       "city": "東伊豆",
       "priceJpy": 13000000,
       "seaViewScore": 2,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/106018567_1_500_500_3.jpg?t=01795662678",
-      "yearBuilt": 1982,
+      "imageUrl": "https://cdn.img-asp.jp/bkn/106018567_1_500_500_3.jpg?t=01796604924",
+      "yearBuilt": 2007,
       "firstSeen": "2026-10-22"
     },
     {
@@ -127,8 +112,8 @@
       "city": "東伊豆",
       "priceJpy": 5000000,
       "seaViewScore": 3,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/75420316_1_500_500_3.jpg?t=01795662664",
-      "yearBuilt": 1993,
+      "imageUrl": "https://cdn.img-asp.jp/bkn/75420316_1_500_500_3.jpg?t=01796604486",
+      "yearBuilt": 1991,
       "firstSeen": "2026-10-22"
     },
     {
@@ -141,8 +126,8 @@
       "city": "東伊豆",
       "priceJpy": 8600000,
       "seaViewScore": 3,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/80136217_1_500_500_3.jpg?t=01795662657",
-      "yearBuilt": 1993,
+      "imageUrl": "https://cdn.img-asp.jp/bkn/80136217_1_500_500_3.jpg?t=01796604912",
+      "yearBuilt": 1984,
       "firstSeen": "2026-10-22"
     },
     {
@@ -155,7 +140,7 @@
       "city": "東伊豆",
       "priceJpy": 30000000,
       "seaViewScore": 3,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/86455043_1_500_500_3.jpg?t=01795662648",
+      "imageUrl": "https://cdn.img-asp.jp/bkn/86455043_1_500_500_3.jpg?t=01796604906",
       "yearBuilt": 1998,
       "firstSeen": "2026-10-22"
     },
@@ -169,9 +154,23 @@
       "city": "東伊豆",
       "priceJpy": 7800000,
       "seaViewScore": 3,
-      "imageUrl": "https://cdn.img-asp.jp/bkn/94642399_1_500_500_3.jpg?t=01795662635",
-      "yearBuilt": 1964,
+      "imageUrl": "https://cdn.img-asp.jp/bkn/94642399_1_500_500_3.jpg?t=01796604878",
+      "yearBuilt": 1975,
       "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "aoba-6cda0a39e5cf2f39",
+      "source": "Aoba Resort",
+      "sourceUrl": "https://www.aoba-resort.com/area-b2/bknarea-ao22301/room95106919.html",
+      "title": "オーナーチェンジ物件 東伊豆町奈良本 戸建",
+      "titleEn": "Higashi-Izu Property",
+      "propertyType": "house",
+      "city": "東伊豆",
+      "priceJpy": 6200000,
+      "seaViewScore": 2,
+      "imageUrl": "https://cdn.img-asp.jp/bkn/95106919_1_500_500_3.jpg?t=01796604877",
+      "yearBuilt": 1989,
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "suumo-59ca8a56285619a3",
@@ -392,19 +391,19 @@
       "lng": 138.982519
     },
     {
-      "id": "suumo-7613cd8cb6aee628",
+      "id": "suumo-5f870cc7eb2dd8b6",
       "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_shimoda/nc_21955869/",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_shimoda/nc_22342192/",
       "title": "白浜 1億7800万円",
       "titleEn": "Shimoda Property",
       "propertyType": "house",
       "city": "下田",
       "priceJpy": 178000000,
       "seaViewScore": 4,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F869%2F21955869%2F21955869_0002.jpg&w=452&h=339",
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F192%2F22342192%2F22342192_0001.jpg&w=452&h=339",
       "yearBuilt": 2020,
       "address": "静岡県下田市白浜",
-      "firstSeen": "2026-10-22",
+      "firstSeen": "2026-12-08",
       "lat": 34.7094815,
       "lng": 138.978844
     },
@@ -422,51 +421,6 @@
       "yearBuilt": 1994,
       "address": "静岡県下田市田牛",
       "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "suumo-136daedecbca13f7",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_22262839/",
-      "title": "妻良 580万円",
-      "titleEn": "Minami-Izu Property",
-      "propertyType": "house",
-      "city": "南伊豆",
-      "priceJpy": 5800000,
-      "seaViewScore": 2,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F839%2F22262839%2F22262839_0001.jpg&w=452&h=339",
-      "yearBuilt": 1965,
-      "address": "静岡県賀茂郡南伊豆町妻良",
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "suumo-e05e2d842a07b971",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_20261530/",
-      "title": "加納 2680万円",
-      "titleEn": "Minami-Izu Property",
-      "propertyType": "house",
-      "city": "南伊豆",
-      "priceJpy": 26800000,
-      "seaViewScore": 2,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F530%2F20261530%2F20261530_0023.jpg&w=452&h=339",
-      "yearBuilt": 2012,
-      "address": "静岡県賀茂郡南伊豆町加納字東通３９８－６",
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "suumo-4df6bff8c82cbaf8",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_77015543/",
-      "title": "奈良本 3480万円",
-      "titleEn": "Higashi-Izu Property",
-      "propertyType": "house",
-      "city": "東伊豆",
-      "priceJpy": 34800000,
-      "seaViewScore": 4,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F543%2F77015543%2F77015543_0004.jpg&w=452&h=339",
-      "yearBuilt": 1977,
-      "address": "静岡県賀茂郡東伊豆町奈良本",
-      "firstSeen": "2026-12-03"
     },
     {
       "id": "suumo-8ea6bba0b00899d1",
@@ -499,6 +453,66 @@
       "firstSeen": "2026-10-22"
     },
     {
+      "id": "suumo-e05e2d842a07b971",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_20261530/",
+      "title": "加納 2680万円",
+      "titleEn": "Minami-Izu Property",
+      "propertyType": "house",
+      "city": "南伊豆",
+      "priceJpy": 26800000,
+      "seaViewScore": 2,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F530%2F20261530%2F20261530_0023.jpg&w=452&h=339",
+      "yearBuilt": 2012,
+      "address": "静岡県賀茂郡南伊豆町加納字東通３９８－６",
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "suumo-136daedecbca13f7",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_22262839/",
+      "title": "妻良 580万円",
+      "titleEn": "Minami-Izu Property",
+      "propertyType": "house",
+      "city": "南伊豆",
+      "priceJpy": 5800000,
+      "seaViewScore": 2,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F839%2F22262839%2F22262839_0001.jpg&w=452&h=339",
+      "yearBuilt": 1965,
+      "address": "静岡県賀茂郡南伊豆町妻良",
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "suumo-4df6bff8c82cbaf8",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_77015543/",
+      "title": "奈良本 3480万円",
+      "titleEn": "Higashi-Izu Property",
+      "propertyType": "house",
+      "city": "東伊豆",
+      "priceJpy": 34800000,
+      "seaViewScore": 4,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F543%2F77015543%2F77015543_0004.jpg&w=452&h=339",
+      "yearBuilt": 1977,
+      "address": "静岡県賀茂郡東伊豆町奈良本",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "suumo-fadbe15808e05497",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_22367189/",
+      "title": "下賀茂 1980万円",
+      "titleEn": "Minami-Izu Property",
+      "propertyType": "house",
+      "city": "南伊豆",
+      "priceJpy": 19800000,
+      "seaViewScore": 2,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F189%2F22367189%2F22367189_0001.jpg&w=452&h=339",
+      "yearBuilt": 1988,
+      "address": "静岡県賀茂郡南伊豆町下賀茂",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "suumo-f7647cf68e1cf88e",
       "source": "SUUMO",
       "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_21782607/",
@@ -529,21 +543,6 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "suumo-4d5e9e1769d2eb8a",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_21782604/",
-      "title": "一條（伊豆急下田駅） 400万円",
-      "titleEn": "Minami-Izu Property",
-      "propertyType": "house",
-      "city": "南伊豆",
-      "priceJpy": 4000000,
-      "seaViewScore": 3,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F604%2F21782604%2F21782604_0001.jpg&w=452&h=339",
-      "yearBuilt": 2019,
-      "address": "静岡県賀茂郡南伊豆町一條",
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "suumo-879758e0bbe408ea",
       "source": "SUUMO",
       "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_21782616/",
@@ -556,6 +555,21 @@
       "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F616%2F21782616%2F21782616_0001.jpg&w=452&h=339",
       "yearBuilt": 1967,
       "address": "静岡県賀茂郡西伊豆町宇久須",
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "suumo-4d5e9e1769d2eb8a",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_21782604/",
+      "title": "一條（伊豆急下田駅） 400万円",
+      "titleEn": "Minami-Izu Property",
+      "propertyType": "house",
+      "city": "南伊豆",
+      "priceJpy": 4000000,
+      "seaViewScore": 3,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F604%2F21782604%2F21782604_0001.jpg&w=452&h=339",
+      "yearBuilt": 2019,
+      "address": "静岡県賀茂郡南伊豆町一條",
       "firstSeen": "2026-10-22"
     },
     {
@@ -619,21 +633,6 @@
       "firstSeen": "2026-11-04"
     },
     {
-      "id": "suumo-32f5547ae92dab01",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_21022835/",
-      "title": "奈良本（伊豆熱川駅） 1200万円",
-      "titleEn": "Higashi-Izu Property",
-      "propertyType": "house",
-      "city": "東伊豆",
-      "priceJpy": 12000000,
-      "seaViewScore": 4,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F835%2F21022835%2F21022835_0001.jpg&w=452&h=339",
-      "yearBuilt": 2001,
-      "address": "静岡県賀茂郡東伊豆町奈良本",
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "suumo-9c288d05578c380b",
       "source": "SUUMO",
       "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_21814079/",
@@ -646,6 +645,21 @@
       "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F079%2F21814079%2F21814079_0001.jpg&w=452&h=339",
       "yearBuilt": 1993,
       "address": "静岡県賀茂郡南伊豆町加納",
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "suumo-32f5547ae92dab01",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_21022835/",
+      "title": "奈良本（伊豆熱川駅） 1200万円",
+      "titleEn": "Higashi-Izu Property",
+      "propertyType": "house",
+      "city": "東伊豆",
+      "priceJpy": 12000000,
+      "seaViewScore": 4,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F835%2F21022835%2F21022835_0001.jpg&w=452&h=339",
+      "yearBuilt": 2001,
+      "address": "静岡県賀茂郡東伊豆町奈良本",
       "firstSeen": "2026-10-22"
     },
     {
@@ -664,19 +678,19 @@
       "firstSeen": "2026-11-15"
     },
     {
-      "id": "suumo-a261fea62f5f48a7",
+      "id": "suumo-d9eccc852be958e0",
       "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_22116588/",
-      "title": "奈良本 1580万円",
-      "titleEn": "Higashi-Izu Property",
+      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_22348649/",
+      "title": "石部 1980万円",
+      "titleEn": "Minami-Izu Property",
       "propertyType": "house",
-      "city": "東伊豆",
-      "priceJpy": 15800000,
+      "city": "南伊豆",
+      "priceJpy": 19800000,
       "seaViewScore": 2,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F588%2F22116588%2F22116588_0001.jpg&w=452&h=339",
-      "yearBuilt": 1987,
-      "address": "静岡県賀茂郡東伊豆町奈良本",
-      "firstSeen": "2026-11-10"
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F649%2F22348649%2F22348649_0001.jpg&w=452&h=339",
+      "yearBuilt": 2005,
+      "address": "静岡県賀茂郡松崎町石部",
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "suumo-e279f698b28d00f1",
@@ -692,21 +706,6 @@
       "yearBuilt": 1957,
       "address": "静岡県賀茂郡東伊豆町片瀬",
       "firstSeen": "2026-11-04"
-    },
-    {
-      "id": "suumo-d9eccc852be958e0",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/chukoikkodate/shizuoka/sc_kamogun/nc_22348649/",
-      "title": "石部 1980万円",
-      "titleEn": "Minami-Izu Property",
-      "propertyType": "house",
-      "city": "南伊豆",
-      "priceJpy": 19800000,
-      "seaViewScore": 2,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F649%2F22348649%2F22348649_0001.jpg&w=452&h=339",
-      "yearBuilt": 2005,
-      "address": "静岡県賀茂郡松崎町石部",
-      "firstSeen": "2026-12-07"
     },
     {
       "id": "suumo-e167b0c1e8df0c2a",
@@ -992,34 +991,6 @@
       "lng": 138.982519
     },
     {
-      "id": "suumo-1c5b73bec15683e1",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/tochi/shizuoka/sc_kamogun/nc_21429675/",
-      "title": "仁科 1580万円",
-      "titleEn": "Minami-Izu Property",
-      "propertyType": "land",
-      "city": "南伊豆",
-      "priceJpy": 15800000,
-      "seaViewScore": 2,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F675%2F21429675%2F21429675_0001.jpg&w=452&h=339",
-      "address": "静岡県賀茂郡西伊豆町仁科",
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "suumo-0b7da9ca09136b1e",
-      "source": "SUUMO",
-      "sourceUrl": "https://suumo.jp/tochi/shizuoka/sc_kamogun/nc_21858822/",
-      "title": "稲取 500万円",
-      "titleEn": "Higashi-Izu Property",
-      "propertyType": "land",
-      "city": "東伊豆",
-      "priceJpy": 5000000,
-      "seaViewScore": 2,
-      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F822%2F21858822%2F21858822_0001.jpg&w=452&h=339",
-      "address": "静岡県賀茂郡東伊豆町稲取3011-269",
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "suumo-1aa99d0647720e1d",
       "source": "SUUMO",
       "sourceUrl": "https://suumo.jp/tochi/shizuoka/sc_kamogun/nc_79108111/",
@@ -1060,6 +1031,34 @@
       "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F275%2F22256275%2F22256275_0001.jpg&w=452&h=339",
       "address": "静岡県賀茂郡河津町浜",
       "firstSeen": "2026-11-24"
+    },
+    {
+      "id": "suumo-0b7da9ca09136b1e",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/tochi/shizuoka/sc_kamogun/nc_21858822/",
+      "title": "稲取 500万円",
+      "titleEn": "Higashi-Izu Property",
+      "propertyType": "land",
+      "city": "東伊豆",
+      "priceJpy": 5000000,
+      "seaViewScore": 2,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F822%2F21858822%2F21858822_0001.jpg&w=452&h=339",
+      "address": "静岡県賀茂郡東伊豆町稲取3011-269",
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "suumo-1c5b73bec15683e1",
+      "source": "SUUMO",
+      "sourceUrl": "https://suumo.jp/tochi/shizuoka/sc_kamogun/nc_21429675/",
+      "title": "仁科 1580万円",
+      "titleEn": "Minami-Izu Property",
+      "propertyType": "land",
+      "city": "南伊豆",
+      "priceJpy": 15800000,
+      "seaViewScore": 2,
+      "imageUrl": "https://img01.suumo.com/jj/resizeImage?src=gazo%2Fbukken%2F050%2FN010000%2Fimg%2F675%2F21429675%2F21429675_0001.jpg&w=452&h=339",
+      "address": "静岡県賀茂郡西伊豆町仁科",
+      "firstSeen": "2026-10-22"
     },
     {
       "id": "suumo-3a3a8b68f93da41c",
